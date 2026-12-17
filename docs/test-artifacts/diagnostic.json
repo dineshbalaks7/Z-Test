@@ -1,0 +1,2145 @@
+{
+  "insights": {
+    "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+    "application_id": "a5838948894b47c095b32e109703dd25",
+    "planned_tests": 8,
+    "evaluated_tests": 8,
+    "passed_tests": 5,
+    "failed_tests": 3,
+    "excluded_outcomes": {
+      "blocked": 0,
+      "automation_error": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "running": 0
+    },
+    "health_score": 62.5,
+    "interpretation": "Poor",
+    "evaluation_coverage": 100.0,
+    "insufficient_coverage": false,
+    "execution_completion": 100.0,
+    "critical_defect_count": 0,
+    "severity_distribution": {
+      "medium": 2,
+      "high": 1
+    },
+    "functionality": [
+      {
+        "name": "Form Validation \u2014 form_1",
+        "planned_tests": 2,
+        "evaluated_tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Boundary & Format \u2014 form_1",
+        "planned_tests": 2,
+        "evaluated_tests": 2,
+        "passed_tests": 1,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 50.0,
+        "interpretation": "Poor",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Navigation",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 1,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Customer management",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 0,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 0.0,
+        "interpretation": "Critical Attention Required",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "API functionality",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 0,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 0.0,
+        "interpretation": "Critical Attention Required",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 1
+      },
+      {
+        "name": "Settings",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 1,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      }
+    ],
+    "areas_to_fix": [
+      {
+        "area_id": "23b1da4640014742aca1b523ecee02fc",
+        "functionality": "Customer service availability",
+        "title": "[Backend Api Failure] Customer service availability",
+        "description": "Automated test case 'Customer service availability' (tc_1f3639741126) failed in environment 'testing' with categories ['backend_api_failure', 'frontend_failure', 'business_logic_failure'] affecting suspected layers ['backend_api', 'business_logic', 'frontend_application_logic', 'user_interface']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "high",
+        "priority": "p2_high",
+        "affected_test_count": 1,
+        "expected_behaviour": "visible_text expected All systems operational",
+        "actual_behaviour": "observed Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nService health\n\nCustomer service unavailable (TEXT_MISMATCH)",
+        "evidence_references": [
+          "assert_0c1fe2c023da45df87a6deeb327e9b78",
+          "con_34888dd1821f439582c9afb6cc03c2c6",
+          "net_959d1543a21240fba39eae4d3fa9ad4e"
+        ],
+        "suspected_failure_layers": [
+          "backend_api",
+          "business_logic",
+          "frontend_application_logic",
+          "user_interface"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Unexpected HTTP 5xx Server Error] Suspected backend api issue: Backend API returned HTTP 5xx on 1 unexpected request(s).",
+            "suspected_failure_layer": "backend_api",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect server API logs and stack traces around the failing endpoint and request timestamp.",
+              "Replay the request against the API endpoint with the captured parameters in a staging environment."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Unexpected HTTP 5xx Server Error] Suspected business logic issue: Backend API returned HTTP 5xx on 1 unexpected request(s).",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          },
+          {
+            "hypothesis_id": "hyp_det_3",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected frontend application logic issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_34888dd1821f439582c9afb6cc03c2c6"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 3
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate backend api",
+            "action_description": "Inspect server API logs and stack traces around the failing endpoint and request timestamp.",
+            "target_layer": "backend_api",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          },
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_34888dd1821f439582c9afb6cc03c2c6"
+            ],
+            "hypothesis_id": "hyp_det_3"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 1,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "23b1da4640014742aca1b523ecee02fc"
+        ]
+      },
+      {
+        "area_id": "79cbbc347b2a4062bde815e48c6879ad",
+        "functionality": "Customer creation confirmation",
+        "title": "[Frontend Failure] Customer creation confirmation",
+        "description": "Automated test case 'Customer creation confirmation' (tc_2289b4dd6b69) failed in environment 'testing' with categories ['frontend_failure', 'business_logic_failure'] affecting suspected layers ['frontend_application_logic', 'user_interface', 'business_logic']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "medium",
+        "priority": "p3_medium",
+        "affected_test_count": 1,
+        "expected_behaviour": "visible_text expected Customer created successfully",
+        "actual_behaviour": "observed Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomers\nCustomer name\nEmail\nCreate customer\n\nCustomer could not be created\n\nName\tEmail\nDemo Customer\tdemo@example.test (TEXT_MISMATCH)",
+        "evidence_references": [
+          "assert_25540d810cb74e24a89a8c1d9f8ac4b1",
+          "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+        ],
+        "suspected_failure_layers": [
+          "frontend_application_logic",
+          "user_interface",
+          "business_logic"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected frontend application logic issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected user interface issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "user_interface",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect rendered DOM attributes, validation feedback bindings, and component visibility conditions."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          },
+          {
+            "hypothesis_id": "hyp_det_3",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected business logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_25540d810cb74e24a89a8c1d9f8ac4b1"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 3
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate user interface",
+            "action_description": "Inspect rendered DOM attributes, validation feedback bindings, and component visibility conditions.",
+            "target_layer": "user_interface",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          },
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_25540d810cb74e24a89a8c1d9f8ac4b1"
+            ],
+            "hypothesis_id": "hyp_det_3"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 1,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "79cbbc347b2a4062bde815e48c6879ad"
+        ]
+      },
+      {
+        "area_id": "4815ff10d25549fda29fc0cb78540ab5",
+        "functionality": "Boundary test for Customer name: below minlength (1 chars)",
+        "title": "[Business Logic Failure] Boundary test for Customer name: below minlength (1 chars)",
+        "description": "Automated test case 'Boundary test for Customer name: below minlength (1 chars)' (tc_7810ffdc5ead) failed in environment 'testing' with categories ['business_logic_failure'] affecting suspected layers ['business_logic', 'frontend_application_logic']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "medium",
+        "priority": "p3_medium",
+        "affected_test_count": 1,
+        "expected_behaviour": "field_invalid expected True",
+        "actual_behaviour": "observed {'native_valid': True, 'native_message': '', 'custom_errors': []} (FORM_ASSERTION_FAILED)",
+        "evidence_references": [
+          "assert_b29c2597f163421e913bc1b09fbdf29f"
+        ],
+        "suspected_failure_layers": [
+          "business_logic",
+          "frontend_application_logic"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected business logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected frontend application logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 2,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "4815ff10d25549fda29fc0cb78540ab5"
+        ]
+      }
+    ],
+    "healing": {
+      "attempts": 1,
+      "verified": 1
+    },
+    "limitations": [
+      "Observed functional testing score; not security, accessibility or production readiness certification.",
+      "Discovered functionality coverage is not measured by execution pass rate.",
+      "Suspected causes require investigation; a single passing retest does not prove a permanent fix."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ac85d4f989974983a0b8e3aaaba402c2",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_4c8008c1961e",
+      "title": "Required field validation: Customer name left empty (form_1)",
+      "order_index": 0,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "passed_without_healing",
+      "outcome": "passed",
+      "assertion_results": [
+        {
+          "assertion_id": "0ae613ac8c694e02a7cdf9299769fa93",
+          "assertion_type": "field_invalid",
+          "status": "passed",
+          "critical": true,
+          "expected_value": true,
+          "actual_value": {
+            "native_valid": false,
+            "native_message": "Please fill out this field.",
+            "custom_errors": []
+          },
+          "duration_ms": 25.63,
+          "timeout_ms": 1000,
+          "timed_out": false,
+          "failure_reason": null,
+          "message": "Field reported invalid state.",
+          "requirement_id": null,
+          "evidence_source": "Observed required=true on 'el_7' in form 'form_1'",
+          "validation_layer": "form",
+          "evidence_refs": [],
+          "metadata": {
+            "validation_layer_detected": "native_html",
+            "note": "Client-side DOM/HTML constraints do not verify backend persistence or server-side validation unless paired with network assertions."
+          }
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_4c8008c1961e",
+        "captured_at": "2026-12-17T07:09:01.901816Z",
+        "current_url": "http://127.0.0.1:63092/customers",
+        "screenshots": [],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:01.901817+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "passed_without_healing",
+        "healed_step_count": 0
+      },
+      "duration_ms": 762.07,
+      "error_message": null,
+      "started_at": "2026-12-17T07:09:01.299340",
+      "completed_at": "2026-12-17T07:09:02.099703"
+    },
+    {
+      "id": "767771f2574a47d888739eeb9e67e759",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_7810ffdc5ead",
+      "title": "Boundary test for Customer name: below minlength (1 chars)",
+      "order_index": 1,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "failed_assertion",
+      "outcome": "failed",
+      "assertion_results": [
+        {
+          "assertion_id": "2974c74834d44e0cb369558ef045ad0b",
+          "assertion_type": "field_invalid",
+          "status": "failed",
+          "critical": true,
+          "expected_value": true,
+          "actual_value": {
+            "native_valid": true,
+            "native_message": "",
+            "custom_errors": []
+          },
+          "duration_ms": 1027.89,
+          "timeout_ms": 1000,
+          "timed_out": true,
+          "failure_reason": "FORM_ASSERTION_FAILED",
+          "message": "Field appears valid despite invalid expectation.",
+          "requirement_id": null,
+          "evidence_source": "observed minlength=2 on 'el_7'",
+          "validation_layer": "form",
+          "evidence_refs": [],
+          "metadata": {
+            "validation_layer_detected": "native_html",
+            "note": "Client-side DOM/HTML constraints do not verify backend persistence or server-side validation unless paired with network assertions."
+          }
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_7810ffdc5ead",
+        "captured_at": "2026-12-17T07:09:04.024309Z",
+        "current_url": "http://127.0.0.1:63092/customers",
+        "screenshots": [
+          {
+            "screenshot_id": "58106e2b59824feba68f2d28725b5a3b",
+            "session_id": "a6e82cada611469a8a43915b4e28bcec",
+            "filename": "a6e82cada611469a8a43915b4e28bcec_58106e2b59824feba68f2d28725b5a3b.png",
+            "screenshot_type": "viewport",
+            "page_url": "http://127.0.0.1:63092/customers",
+            "timestamp": "2026-12-17T07:09:04.024110Z",
+            "size_bytes": 23496,
+            "mime_type": "image/png",
+            "masked": false
+          }
+        ],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:04.024310+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "failed_assertion",
+        "healed_step_count": 0
+      },
+      "duration_ms": 1993.44,
+      "error_message": "Field appears valid despite invalid expectation.",
+      "started_at": "2026-12-17T07:09:02.277294",
+      "completed_at": "2026-12-17T07:09:04.297879"
+    },
+    {
+      "id": "a142be0e368147b7beab78babd04f9bf",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_e6639f248ddb",
+      "title": "Boundary test for Customer name: at maxlength (80 chars)",
+      "order_index": 2,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "passed_without_healing",
+      "outcome": "passed",
+      "assertion_results": [
+        {
+          "assertion_id": "7159386fbfca41c2afaa5a78c8e1d1b9",
+          "assertion_type": "field_valid",
+          "status": "passed",
+          "critical": true,
+          "expected_value": true,
+          "actual_value": {
+            "native_valid": true,
+            "custom_errors": []
+          },
+          "duration_ms": 22.57,
+          "timeout_ms": 1000,
+          "timed_out": false,
+          "failure_reason": null,
+          "message": "Field satisfies native and visible custom validation (client-side only; does not prove server validation).",
+          "requirement_id": null,
+          "evidence_source": "observed maxlength=80 on 'el_7'",
+          "validation_layer": "form",
+          "evidence_refs": [],
+          "metadata": {
+            "validation_layer_detected": "native_html",
+            "note": "Client-side DOM/HTML constraints do not verify backend persistence or server-side validation unless paired with network assertions."
+          }
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_e6639f248ddb",
+        "captured_at": "2026-12-17T07:09:05.379380Z",
+        "current_url": "http://127.0.0.1:63092/customers",
+        "screenshots": [],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:05.379380+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "passed_without_healing",
+        "healed_step_count": 0
+      },
+      "duration_ms": 526.64,
+      "error_message": null,
+      "started_at": "2026-12-17T07:09:04.963551",
+      "completed_at": "2026-12-17T07:09:05.513627"
+    },
+    {
+      "id": "c2171caa4bb84cfbab3cabcb18a31ff6",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_8b392095c8e0",
+      "title": "Required field validation: Email left empty (form_1)",
+      "order_index": 3,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "passed_without_healing",
+      "outcome": "passed",
+      "assertion_results": [
+        {
+          "assertion_id": "327b9ac5a1224d218a728b309fb1c4a2",
+          "assertion_type": "field_invalid",
+          "status": "passed",
+          "critical": true,
+          "expected_value": true,
+          "actual_value": {
+            "native_valid": false,
+            "native_message": "Please fill out this field.",
+            "custom_errors": []
+          },
+          "duration_ms": 11.68,
+          "timeout_ms": 1000,
+          "timed_out": false,
+          "failure_reason": null,
+          "message": "Field reported invalid state.",
+          "requirement_id": null,
+          "evidence_source": "Observed required=true on 'el_8' in form 'form_1'",
+          "validation_layer": "form",
+          "evidence_refs": [],
+          "metadata": {
+            "validation_layer_detected": "native_html",
+            "note": "Client-side DOM/HTML constraints do not verify backend persistence or server-side validation unless paired with network assertions."
+          }
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_8b392095c8e0",
+        "captured_at": "2026-12-17T07:09:06.062254Z",
+        "current_url": "http://127.0.0.1:63092/customers",
+        "screenshots": [],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:06.062254+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "passed_without_healing",
+        "healed_step_count": 0
+      },
+      "duration_ms": 496.28,
+      "error_message": null,
+      "started_at": "2026-12-17T07:09:05.646977",
+      "completed_at": "2026-12-17T07:09:06.166938"
+    },
+    {
+      "id": "999cfd73a4a64e198a1d29b713b9f780",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_e84408e37474",
+      "title": "Search page is available",
+      "order_index": 4,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "passed_without_healing",
+      "outcome": "passed",
+      "assertion_results": [
+        {
+          "assertion_id": "abb27d7185e2464290626e5534763e73",
+          "assertion_type": "visible_text",
+          "status": "passed",
+          "critical": true,
+          "expected_value": "Customer search",
+          "actual_value": "Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomer search\nSearch\n\nDemo Customer",
+          "duration_ms": 22.92,
+          "timeout_ms": 1000,
+          "timed_out": false,
+          "failure_reason": null,
+          "message": "Expected text satisfied.",
+          "requirement_id": null,
+          "evidence_source": "REQ-1",
+          "validation_layer": "ui",
+          "evidence_refs": [],
+          "metadata": {}
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_e84408e37474",
+        "captured_at": "2026-12-17T07:09:06.479047Z",
+        "current_url": "http://127.0.0.1:63092/search",
+        "screenshots": [],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:06.479047+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "passed_without_healing",
+        "healed_step_count": 0
+      },
+      "duration_ms": 248.6,
+      "error_message": null,
+      "started_at": "2026-12-17T07:09:06.302079",
+      "completed_at": "2026-12-17T07:09:06.572051"
+    },
+    {
+      "id": "d018e3084c4e4c218ca6eee431c97916",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_2289b4dd6b69",
+      "title": "Customer creation confirmation",
+      "order_index": 5,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "failed_assertion",
+      "outcome": "failed",
+      "assertion_results": [
+        {
+          "assertion_id": "199ebdf88cda4e01a120dae99ec24ac7",
+          "assertion_type": "visible_text",
+          "status": "failed",
+          "critical": true,
+          "expected_value": "Customer created successfully",
+          "actual_value": "Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomers\nCustomer name\nEmail\nCreate customer\n\nCustomer could not be created\n\nName\tEmail\nDemo Customer\tdemo@example.test",
+          "duration_ms": 1017.03,
+          "timeout_ms": 1000,
+          "timed_out": true,
+          "failure_reason": "TEXT_MISMATCH",
+          "message": "Observed text 'Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomers\nCustomer name\nEmail\nCreate customer\n\nCustomer could not be created\n\nName\tEmail\nDemo Customer\tdemo@example.test' did not satisfy 'Customer created successfully' (visible_text).",
+          "requirement_id": null,
+          "evidence_source": "REQ-1",
+          "validation_layer": "ui",
+          "evidence_refs": [],
+          "metadata": {}
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_2289b4dd6b69",
+        "captured_at": "2026-12-17T07:09:08.159259Z",
+        "current_url": "http://127.0.0.1:63092/customers",
+        "screenshots": [
+          {
+            "screenshot_id": "10970c636d454b3888aaf12922b70e36",
+            "session_id": "3645fd0c1fe843bbba34dca2f62534c3",
+            "filename": "3645fd0c1fe843bbba34dca2f62534c3_10970c636d454b3888aaf12922b70e36.png",
+            "screenshot_type": "viewport",
+            "page_url": "http://127.0.0.1:63092/customers",
+            "timestamp": "2026-12-17T07:09:08.159085Z",
+            "size_bytes": 21705,
+            "mime_type": "image/png",
+            "masked": false
+          }
+        ],
+        "network_event_refs": [],
+        "console_error_refs": [
+          {
+            "event_type": "console_error",
+            "message": "Controlled record creation defect",
+            "source": "http://127.0.0.1:63092/customers",
+            "line_number": 0,
+            "page_url": "http://127.0.0.1:63092/customers",
+            "occurrence_count": 1,
+            "first_seen_at": "2026-12-17T07:09:07.044822Z",
+            "last_seen_at": "2026-12-17T07:09:07.044822Z",
+            "sequence_id": 1,
+            "timestamp": "2026-12-17T07:09:07.044822Z"
+          }
+        ],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:08.159260+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "failed_assertion",
+        "healed_step_count": 0
+      },
+      "duration_ms": 1571.85,
+      "error_message": "Observed text 'Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomers\nCustomer name\nEmail\nCreate customer\n\nCustomer could not be created\n\nName\tEmail\nDemo Customer\tdemo@example.test' did not satisfy 'Customer created successfully' (visible_text).",
+      "started_at": "2026-12-17T07:09:06.698335",
+      "completed_at": "2026-12-17T07:09:08.294660"
+    },
+    {
+      "id": "967fb3f3245b41c1b5efda389dc981ed",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_1f3639741126",
+      "title": "Customer service availability",
+      "order_index": 6,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 0,
+      "healing_status": "failed_assertion",
+      "outcome": "failed",
+      "assertion_results": [
+        {
+          "assertion_id": "c12c2a427e96435eac261901477d4a86",
+          "assertion_type": "visible_text",
+          "status": "failed",
+          "critical": true,
+          "expected_value": "All systems operational",
+          "actual_value": "Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nService health\n\nCustomer service unavailable",
+          "duration_ms": 1016.42,
+          "timeout_ms": 1000,
+          "timed_out": true,
+          "failure_reason": "TEXT_MISMATCH",
+          "message": "Observed text 'Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nService health\n\nCustomer service unavailable' did not satisfy 'All systems operational' (visible_text).",
+          "requirement_id": null,
+          "evidence_source": "REQ-1",
+          "validation_layer": "ui",
+          "evidence_refs": [],
+          "metadata": {}
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_1f3639741126",
+        "captured_at": "2026-12-17T07:09:09.662549Z",
+        "current_url": "http://127.0.0.1:63092/api-error",
+        "screenshots": [
+          {
+            "screenshot_id": "8743e2f47f664bf4bcd5b0be0280f11b",
+            "session_id": "bb6ff4f3a0bf4052b199eb44ab803ac9",
+            "filename": "bb6ff4f3a0bf4052b199eb44ab803ac9_8743e2f47f664bf4bcd5b0be0280f11b.png",
+            "screenshot_type": "viewport",
+            "page_url": "http://127.0.0.1:63092/api-error",
+            "timestamp": "2026-12-17T07:09:09.662372Z",
+            "size_bytes": 14836,
+            "mime_type": "image/png",
+            "masked": false
+          }
+        ],
+        "network_event_refs": [
+          {
+            "event_type": "http_error",
+            "request_id": "3de020248fed43e9bc6b19d9e42711c2",
+            "method": "GET",
+            "url": "http://127.0.0.1:63092/api/customers",
+            "endpoint_path": "/api/customers",
+            "status_code": 503,
+            "status_category": "http_error",
+            "resource_type": "fetch",
+            "failure_reason": null,
+            "redirect_from_url": null,
+            "redirect_to_url": null,
+            "page_url": "http://127.0.0.1:63092/api-error",
+            "duration_ms": 24.31,
+            "started_at": "2026-12-17T07:09:08.507860Z",
+            "completed_at": "2026-12-17T07:09:08.532134Z",
+            "incomplete": false,
+            "sequence_id": 2,
+            "timestamp": "2026-12-17T07:09:08.532134Z"
+          }
+        ],
+        "console_error_refs": [
+          {
+            "event_type": "console_error",
+            "message": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+            "source": "http://127.0.0.1:63092/api/customers",
+            "line_number": 0,
+            "page_url": "http://127.0.0.1:63092/api-error",
+            "occurrence_count": 1,
+            "first_seen_at": "2026-12-17T07:09:08.533369Z",
+            "last_seen_at": "2026-12-17T07:09:08.533369Z",
+            "sequence_id": 1,
+            "timestamp": "2026-12-17T07:09:08.533369Z"
+          },
+          {
+            "event_type": "console_error",
+            "message": "Customer API returned 503",
+            "source": "http://127.0.0.1:63092/api-error",
+            "line_number": 0,
+            "page_url": "http://127.0.0.1:63092/api-error",
+            "occurrence_count": 1,
+            "first_seen_at": "2026-12-17T07:09:08.534062Z",
+            "last_seen_at": "2026-12-17T07:09:08.534062Z",
+            "sequence_id": 2,
+            "timestamp": "2026-12-17T07:09:08.534062Z"
+          }
+        ],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:09.662550+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "failed_assertion",
+        "healed_step_count": 0
+      },
+      "duration_ms": 1346.61,
+      "error_message": "Observed text 'Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nService health\n\nCustomer service unavailable' did not satisfy 'All systems operational' (visible_text).",
+      "started_at": "2026-12-17T07:09:08.441000",
+      "completed_at": "2026-12-17T07:09:09.823239"
+    },
+    {
+      "id": "4e59cb641a364fc0afd8e1b675e37343",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_id": "tc_1ca42ebb6a95",
+      "title": "Save preferences with eligible locator recovery",
+      "order_index": 7,
+      "dataset_row_index": null,
+      "dataset_version_id": null,
+      "generated_unique_ids": [],
+      "healed_count": 1,
+      "healing_status": "passed_with_verified_healing",
+      "outcome": "passed",
+      "assertion_results": [
+        {
+          "assertion_id": "0124b2e3abaa476d94652e1e30ef783c",
+          "assertion_type": "visible_text",
+          "status": "passed",
+          "critical": true,
+          "expected_value": "Saved successfully",
+          "actual_value": "Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nLocator lab\n\nChanges to the selector preserve the same accessible intent.\n\nSave preferences\n\nSaved successfully",
+          "duration_ms": 6.83,
+          "timeout_ms": 1000,
+          "timed_out": false,
+          "failure_reason": null,
+          "message": "Expected text satisfied.",
+          "requirement_id": null,
+          "evidence_source": "REQ-1",
+          "validation_layer": "ui",
+          "evidence_refs": [],
+          "metadata": {}
+        }
+      ],
+      "precondition_results": [
+        {
+          "precondition_id": "sys_approved_version",
+          "precondition_type": "approved_plan_version",
+          "description": "Immutable approved test plan version present.",
+          "status": "satisfied",
+          "message": "Using approved version '32e179d5319c49b9869d7bb1a9f02094'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_authorised_target",
+          "precondition_type": "authorised_target",
+          "description": "Target base URL is authorised by security policy.",
+          "status": "satisfied",
+          "message": "Authorised target 'http://127.0.0.1:63092'.",
+          "details": {}
+        },
+        {
+          "precondition_id": "sys_browser_session",
+          "precondition_type": "browser_session",
+          "description": "Isolated browser session is available.",
+          "status": "satisfied",
+          "message": "Browser session active.",
+          "details": {}
+        }
+      ],
+      "evidence_refs": {
+        "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+        "test_case_id": "tc_1ca42ebb6a95",
+        "captured_at": "2026-12-17T07:09:12.117799Z",
+        "current_url": "http://127.0.0.1:63092/healing",
+        "screenshots": [],
+        "network_event_refs": [],
+        "console_error_refs": [],
+        "observed_elements": [],
+        "assertion_timestamps": [
+          "2026-12-17T07:09:12.117800+00:00"
+        ]
+      },
+      "cleanup_results": [],
+      "metrics": {
+        "contradictory_evidence": [],
+        "soft_failure_count": 0,
+        "healing_status": "passed_with_verified_healing",
+        "healed_step_count": 1
+      },
+      "duration_ms": 2323.34,
+      "error_message": null,
+      "started_at": "2026-12-17T07:09:09.954836",
+      "completed_at": "2026-12-17T07:09:12.299605"
+    }
+  ],
+  "steps": [
+    {
+      "id": "66b0cf782fdd4b7682e63ff8c15f5e8f",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "ac85d4f989974983a0b8e3aaaba402c2",
+      "test_case_id": "tc_4c8008c1961e",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 76.12,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/customers",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/customers",
+        "title": "Customers",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:01.392777",
+      "completed_at": "2026-12-17T07:09:01.469464",
+      "executed_at": "2026-12-17T07:09:01.487538"
+    },
+    {
+      "id": "8e5aef82cdfa45a49255fdca451b0418",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "ac85d4f989974983a0b8e3aaaba402c2",
+      "test_case_id": "tc_4c8008c1961e",
+      "step_order": 2,
+      "action": "clear",
+      "status": "success",
+      "duration_ms": 72.13,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "clear",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Customer name",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:01.627398",
+      "completed_at": "2026-12-17T07:09:01.699850",
+      "executed_at": "2026-12-17T07:09:01.717858"
+    },
+    {
+      "id": "a43bd3526c2b4569a2673f59d173a508",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "ac85d4f989974983a0b8e3aaaba402c2",
+      "test_case_id": "tc_4c8008c1961e",
+      "step_order": 3,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 65.87,
+      "sanitised_parameters": {
+        "step_order": 3,
+        "action": "click",
+        "locator": {
+          "strategy": "test_id",
+          "value": "create-customer",
+          "role": null,
+          "name": null,
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "test_id",
+        "url": "http://127.0.0.1:63092/customers"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:01.754834",
+      "completed_at": "2026-12-17T07:09:01.821077",
+      "executed_at": "2026-12-17T07:09:01.842334"
+    },
+    {
+      "id": "37fb4b7eac9c442aa79243bc533a5d4b",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "767771f2574a47d888739eeb9e67e759",
+      "test_case_id": "tc_7810ffdc5ead",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 89.42,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/customers",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/customers",
+        "title": "Customers",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:02.397674",
+      "completed_at": "2026-12-17T07:09:02.487500",
+      "executed_at": "2026-12-17T07:09:02.504300"
+    },
+    {
+      "id": "2176ea6d92ec4445a605a97d269a7797",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "767771f2574a47d888739eeb9e67e759",
+      "test_case_id": "tc_7810ffdc5ead",
+      "step_order": 2,
+      "action": "fill",
+      "status": "success",
+      "duration_ms": 48.97,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "fill",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Customer name",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": "[REDACTED]",
+        "test_data_ref": "boundary_el_7",
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role",
+        "length": 20
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:02.694473",
+      "completed_at": "2026-12-17T07:09:02.743742",
+      "executed_at": "2026-12-17T07:09:02.760357"
+    },
+    {
+      "id": "c5309cf218aa426fafcc51a1fac39347",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "767771f2574a47d888739eeb9e67e759",
+      "test_case_id": "tc_7810ffdc5ead",
+      "step_order": 3,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 48.38,
+      "sanitised_parameters": {
+        "step_order": 3,
+        "action": "click",
+        "locator": {
+          "strategy": "test_id",
+          "value": "create-customer",
+          "role": null,
+          "name": null,
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "test_id",
+        "url": "http://127.0.0.1:63092/customers"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:02.796766",
+      "completed_at": "2026-12-17T07:09:02.845416",
+      "executed_at": "2026-12-17T07:09:02.864039"
+    },
+    {
+      "id": "eaf4eff308c7413da011cb5d2c4d7e0d",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "a142be0e368147b7beab78babd04f9bf",
+      "test_case_id": "tc_e6639f248ddb",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 47.49,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/customers",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/customers",
+        "title": "Customers",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.015729",
+      "completed_at": "2026-12-17T07:09:05.063546",
+      "executed_at": "2026-12-17T07:09:05.076182"
+    },
+    {
+      "id": "04f3758812c04398be3413b373b6cfdd",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "a142be0e368147b7beab78babd04f9bf",
+      "test_case_id": "tc_e6639f248ddb",
+      "step_order": 2,
+      "action": "fill",
+      "status": "success",
+      "duration_ms": 32.56,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "fill",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Customer name",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": "[REDACTED]",
+        "test_data_ref": "boundary_el_7",
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role",
+        "length": 20
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.166510",
+      "completed_at": "2026-12-17T07:09:05.199297",
+      "executed_at": "2026-12-17T07:09:05.212288"
+    },
+    {
+      "id": "ce048f381fec46489ccc3752dc6c9ea5",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "a142be0e368147b7beab78babd04f9bf",
+      "test_case_id": "tc_e6639f248ddb",
+      "step_order": 3,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 53.3,
+      "sanitised_parameters": {
+        "step_order": 3,
+        "action": "click",
+        "locator": {
+          "strategy": "test_id",
+          "value": "create-customer",
+          "role": null,
+          "name": null,
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "test_id",
+        "url": "http://127.0.0.1:63092/customers"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.241282",
+      "completed_at": "2026-12-17T07:09:05.294792",
+      "executed_at": "2026-12-17T07:09:05.312305"
+    },
+    {
+      "id": "fa47fd9abae247559dfce58f3a8d3859",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "c2171caa4bb84cfbab3cabcb18a31ff6",
+      "test_case_id": "tc_8b392095c8e0",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 59.13,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/customers",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/customers",
+        "title": "Customers",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.704735",
+      "completed_at": "2026-12-17T07:09:05.764194",
+      "executed_at": "2026-12-17T07:09:05.779202"
+    },
+    {
+      "id": "c5564eeddaad4107922be67dce82d042",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "c2171caa4bb84cfbab3cabcb18a31ff6",
+      "test_case_id": "tc_8b392095c8e0",
+      "step_order": 2,
+      "action": "clear",
+      "status": "success",
+      "duration_ms": 32.42,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "clear",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Email",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.902438",
+      "completed_at": "2026-12-17T07:09:05.935301",
+      "executed_at": "2026-12-17T07:09:05.951348"
+    },
+    {
+      "id": "adb1e12973df4df98f873fc74cda3cec",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "c2171caa4bb84cfbab3cabcb18a31ff6",
+      "test_case_id": "tc_8b392095c8e0",
+      "step_order": 3,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 33.09,
+      "sanitised_parameters": {
+        "step_order": 3,
+        "action": "click",
+        "locator": {
+          "strategy": "test_id",
+          "value": "create-customer",
+          "role": null,
+          "name": null,
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "test_id",
+        "url": "http://127.0.0.1:63092/customers"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:05.982142",
+      "completed_at": "2026-12-17T07:09:06.015467",
+      "executed_at": "2026-12-17T07:09:06.028645"
+    },
+    {
+      "id": "6fa72b2d27de49098eafa3d087146dd1",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "999cfd73a4a64e198a1d29b713b9f780",
+      "test_case_id": "tc_e84408e37474",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 46.91,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/search",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/search",
+        "title": "Search",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:06.371850",
+      "completed_at": "2026-12-17T07:09:06.419113",
+      "executed_at": "2026-12-17T07:09:06.434675"
+    },
+    {
+      "id": "b1e7129dce1649ddb3dada3a3aa29bf9",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "d018e3084c4e4c218ca6eee431c97916",
+      "test_case_id": "tc_2289b4dd6b69",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 47.65,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/customers",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/customers",
+        "title": "Customers",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:06.747668",
+      "completed_at": "2026-12-17T07:09:06.795595",
+      "executed_at": "2026-12-17T07:09:06.807744"
+    },
+    {
+      "id": "a6a7b82af40e4f4482f4b679056eaaa9",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "d018e3084c4e4c218ca6eee431c97916",
+      "test_case_id": "tc_2289b4dd6b69",
+      "step_order": 2,
+      "action": "fill",
+      "status": "success",
+      "duration_ms": 27.44,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "fill",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Customer name",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": "Synthetic QA",
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role",
+        "length": 12
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:06.890120",
+      "completed_at": "2026-12-17T07:09:06.917737",
+      "executed_at": "2026-12-17T07:09:06.928572"
+    },
+    {
+      "id": "673b734e593f4e8cb72c4aaf26f853d5",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "d018e3084c4e4c218ca6eee431c97916",
+      "test_case_id": "tc_2289b4dd6b69",
+      "step_order": 3,
+      "action": "fill",
+      "status": "success",
+      "duration_ms": 9.13,
+      "sanitised_parameters": {
+        "step_order": 3,
+        "action": "fill",
+        "locator": {
+          "strategy": "role",
+          "value": null,
+          "role": "textbox",
+          "name": "Email",
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": "qa@example.test",
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role",
+        "length": 15
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:06.954223",
+      "completed_at": "2026-12-17T07:09:06.963527",
+      "executed_at": "2026-12-17T07:09:06.975674"
+    },
+    {
+      "id": "b5ebbd6e69454fb49a5abc0cdeb02d53",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "d018e3084c4e4c218ca6eee431c97916",
+      "test_case_id": "tc_2289b4dd6b69",
+      "step_order": 4,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 40.81,
+      "sanitised_parameters": {
+        "step_order": 4,
+        "action": "click",
+        "locator": {
+          "strategy": "test_id",
+          "value": "create-customer",
+          "role": null,
+          "name": null,
+          "exact": false,
+          "ref_id": null
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "test_id",
+        "url": "http://127.0.0.1:63092/customers"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 1
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:07.005006",
+      "completed_at": "2026-12-17T07:09:07.045985",
+      "executed_at": "2026-12-17T07:09:07.059140"
+    },
+    {
+      "id": "3c10e2f2caee469bb05dad3bc15fa814",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "967fb3f3245b41c1b5efda389dc981ed",
+      "test_case_id": "tc_1f3639741126",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 44.14,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/api-error",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/api-error",
+        "title": "Service health",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 2,
+          "console_seq_start": 0,
+          "console_seq_end": 2
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:08.490014",
+      "completed_at": "2026-12-17T07:09:08.534553",
+      "executed_at": "2026-12-17T07:09:08.548134"
+    },
+    {
+      "id": "4728fa93b81d4a88956efaa961a92671",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "4e59cb641a364fc0afd8e1b675e37343",
+      "test_case_id": "tc_1ca42ebb6a95",
+      "step_order": 1,
+      "action": "navigate",
+      "status": "success",
+      "duration_ms": 38.19,
+      "sanitised_parameters": {
+        "step_order": 1,
+        "action": "navigate",
+        "locator": null,
+        "url": "http://127.0.0.1:63092/healing",
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "url": "http://127.0.0.1:63092/healing",
+        "title": "Locator lab",
+        "status_code": 200,
+        "navigation_generation": 2
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 0,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:09.995746",
+      "completed_at": "2026-12-17T07:09:10.034149",
+      "executed_at": "2026-12-17T07:09:10.060396"
+    },
+    {
+      "id": "52583a5eac9049a78318e9bd76cae385",
+      "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+      "test_case_execution_id": "4e59cb641a364fc0afd8e1b675e37343",
+      "test_case_id": "tc_1ca42ebb6a95",
+      "step_order": 2,
+      "action": "click",
+      "status": "success",
+      "duration_ms": 39.85,
+      "sanitised_parameters": {
+        "step_order": 2,
+        "action": "click",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Save preferences",
+          "exact": false
+        },
+        "url": null,
+        "input_value": null,
+        "test_data_ref": null,
+        "key": null,
+        "attribute": null,
+        "wait_state": "visible"
+      },
+      "result_data": {
+        "strategy": "role",
+        "url": "http://127.0.0.1:63092/healing"
+      },
+      "evidence_refs": [
+        {
+          "kind": "telemetry_window",
+          "network_seq_start": 1,
+          "network_seq_end": 1,
+          "console_seq_start": 0,
+          "console_seq_end": 0
+        }
+      ],
+      "error_code": null,
+      "error_message": "",
+      "started_at": "2026-12-17T07:09:12.032632",
+      "completed_at": "2026-12-17T07:09:12.072850",
+      "executed_at": "2026-12-17T07:09:12.087760"
+    }
+  ]
+}

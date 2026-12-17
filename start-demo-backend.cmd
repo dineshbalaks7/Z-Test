@@ -1,0 +1,13 @@
+@echo off
+set APP_ENV=development
+set BROWSER_ALLOW_LOCALHOST=true
+set BROWSER_ALLOWED_ORIGINS=["http://127.0.0.1:8765","https://automationexercise.com","https://the-internet.herokuapp.com","https://www.saucedemo.com","https://automationbookstore.com","https://z3connect.com","https://googleads.g.doubleclick.net","https://adservice.google.com","https://pagead2.googlesyndication.com","https://www.google.com"]
+set CORS_ORIGINS=["http://localhost:5173","http://127.0.0.1:5173"]
+set DEMO_SCRIPTED_LLM=true
+set RCA_LLM_ENABLED=false
+set HEALING_LLM_ENABLED=false
+set EXECUTION_STOP_ON_CRITICAL_FAILURE=false
+set PLANNING_MAX_TEST_CASES=8
+set BROWSER_ACTION_TIMEOUT_MS=1500
+set ASSERTION_DEFAULT_TIMEOUT_MS=1500
+call "%~dp0start-backend.cmd"

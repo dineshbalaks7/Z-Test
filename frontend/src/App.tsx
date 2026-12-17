@@ -1,0 +1,7 @@
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { AppLayout } from './components/AppLayout';
+import { WorkspaceProvider, Overview, Applications, NewTest, TestPlans, LiveExecution, BugExplorer, HealthInsights, AskZTest, TestHistory, Reports, Settings } from './pages/Workspace';
+const client = new QueryClient({ defaultOptions: { queries: { refetchOnWindowFocus: false, retry: 1 } } });
+export function App() { return <QueryClientProvider client={client}><BrowserRouter><WorkspaceProvider><Routes><Route element={<AppLayout />}><Route path="/" element={<Overview />}/><Route path="/applications" element={<Applications />}/><Route path="/tests/new" element={<NewTest />}/><Route path="/test-plans" element={<TestPlans />}/><Route path="/executions/live" element={<LiveExecution />}/><Route path="/bugs" element={<BugExplorer />}/><Route path="/insights" element={<HealthInsights />}/><Route path="/ask" element={<AskZTest />}/><Route path="/history" element={<TestHistory />}/><Route path="/regression" element={<Navigate to="/history" replace/>}/><Route path="/reports" element={<Reports />}/><Route path="/settings" element={<Settings />}/><Route path="*" element={<Navigate to="/" replace/>}/></Route></Routes></WorkspaceProvider></BrowserRouter></QueryClientProvider>; }
+export default App;

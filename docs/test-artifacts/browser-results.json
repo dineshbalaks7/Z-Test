@@ -1,0 +1,484 @@
+{
+  "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+  "retest_id": "bbe94411e7ce4adea5e7c10e2b095bae",
+  "elapsed_seconds": 26.92,
+  "insights": {
+    "execution_id": "8fa8d3b3952146d2a89d35021ec29da1",
+    "application_id": "a5838948894b47c095b32e109703dd25",
+    "planned_tests": 8,
+    "evaluated_tests": 8,
+    "passed_tests": 5,
+    "failed_tests": 3,
+    "excluded_outcomes": {
+      "blocked": 0,
+      "automation_error": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "running": 0
+    },
+    "health_score": 62.5,
+    "interpretation": "Poor",
+    "evaluation_coverage": 100.0,
+    "insufficient_coverage": false,
+    "execution_completion": 100.0,
+    "critical_defect_count": 0,
+    "severity_distribution": {
+      "medium": 2,
+      "high": 1
+    },
+    "functionality": [
+      {
+        "name": "Form Validation \u2014 form_1",
+        "planned_tests": 2,
+        "evaluated_tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Boundary & Format \u2014 form_1",
+        "planned_tests": 2,
+        "evaluated_tests": 2,
+        "passed_tests": 1,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 50.0,
+        "interpretation": "Poor",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Navigation",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 1,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "Customer management",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 0,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 0.0,
+        "interpretation": "Critical Attention Required",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      },
+      {
+        "name": "API functionality",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 0,
+        "failed_tests": 1,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 0.0,
+        "interpretation": "Critical Attention Required",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 1
+      },
+      {
+        "name": "Settings",
+        "planned_tests": 1,
+        "evaluated_tests": 1,
+        "passed_tests": 1,
+        "failed_tests": 0,
+        "excluded_outcomes": {
+          "blocked": 0,
+          "automation_error": 0,
+          "inconclusive": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "pending": 0,
+          "running": 0
+        },
+        "health_score": 100.0,
+        "interpretation": "Healthy",
+        "evaluation_coverage": 100.0,
+        "insufficient_coverage": false,
+        "critical_defect_count": 0,
+        "high_severity_defect_count": 0
+      }
+    ],
+    "areas_to_fix": [
+      {
+        "area_id": "23b1da4640014742aca1b523ecee02fc",
+        "functionality": "Customer service availability",
+        "title": "[Backend Api Failure] Customer service availability",
+        "description": "Automated test case 'Customer service availability' (tc_1f3639741126) failed in environment 'testing' with categories ['backend_api_failure', 'frontend_failure', 'business_logic_failure'] affecting suspected layers ['backend_api', 'business_logic', 'frontend_application_logic', 'user_interface']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "high",
+        "priority": "p2_high",
+        "affected_test_count": 1,
+        "expected_behaviour": "visible_text expected All systems operational",
+        "actual_behaviour": "observed Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nService health\n\nCustomer service unavailable (TEXT_MISMATCH)",
+        "evidence_references": [
+          "assert_0c1fe2c023da45df87a6deeb327e9b78",
+          "con_34888dd1821f439582c9afb6cc03c2c6",
+          "net_959d1543a21240fba39eae4d3fa9ad4e"
+        ],
+        "suspected_failure_layers": [
+          "backend_api",
+          "business_logic",
+          "frontend_application_logic",
+          "user_interface"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Unexpected HTTP 5xx Server Error] Suspected backend api issue: Backend API returned HTTP 5xx on 1 unexpected request(s).",
+            "suspected_failure_layer": "backend_api",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect server API logs and stack traces around the failing endpoint and request timestamp.",
+              "Replay the request against the API endpoint with the captured parameters in a staging environment."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Unexpected HTTP 5xx Server Error] Suspected business logic issue: Backend API returned HTTP 5xx on 1 unexpected request(s).",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          },
+          {
+            "hypothesis_id": "hyp_det_3",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected frontend application logic issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_34888dd1821f439582c9afb6cc03c2c6"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 3
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate backend api",
+            "action_description": "Inspect server API logs and stack traces around the failing endpoint and request timestamp.",
+            "target_layer": "backend_api",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "net_959d1543a21240fba39eae4d3fa9ad4e"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          },
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_34888dd1821f439582c9afb6cc03c2c6"
+            ],
+            "hypothesis_id": "hyp_det_3"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 1,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "23b1da4640014742aca1b523ecee02fc"
+        ]
+      },
+      {
+        "area_id": "79cbbc347b2a4062bde815e48c6879ad",
+        "functionality": "Customer creation confirmation",
+        "title": "[Frontend Failure] Customer creation confirmation",
+        "description": "Automated test case 'Customer creation confirmation' (tc_2289b4dd6b69) failed in environment 'testing' with categories ['frontend_failure', 'business_logic_failure'] affecting suspected layers ['frontend_application_logic', 'user_interface', 'business_logic']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "medium",
+        "priority": "p3_medium",
+        "affected_test_count": 1,
+        "expected_behaviour": "visible_text expected Customer created successfully",
+        "actual_behaviour": "observed Z-TEST / CONTROLLED DEMONSTRATION TARGET\nDashboard\nLogin\nCustomers\nSearch\nService health\nLocator lab\nCustomers\nCustomer name\nEmail\nCreate customer\n\nCustomer could not be created\n\nName\tEmail\nDemo Customer\tdemo@example.test (TEXT_MISMATCH)",
+        "evidence_references": [
+          "assert_25540d810cb74e24a89a8c1d9f8ac4b1",
+          "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+        ],
+        "suspected_failure_layers": [
+          "frontend_application_logic",
+          "user_interface",
+          "business_logic"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected frontend application logic issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Frontend JavaScript Exception / Console Error] Suspected user interface issue: Uncaught JavaScript exception or console error observed in browser execution.",
+            "suspected_failure_layer": "user_interface",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect rendered DOM attributes, validation feedback bindings, and component visibility conditions."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          },
+          {
+            "hypothesis_id": "hyp_det_3",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected business logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_25540d810cb74e24a89a8c1d9f8ac4b1"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 3
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate user interface",
+            "action_description": "Inspect rendered DOM attributes, validation feedback bindings, and component visibility conditions.",
+            "target_layer": "user_interface",
+            "supporting_evidence_ids": [
+              "con_ce8d1b1ccaa0403ca5ccf2039696535f"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          },
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_25540d810cb74e24a89a8c1d9f8ac4b1"
+            ],
+            "hypothesis_id": "hyp_det_3"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 1,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "79cbbc347b2a4062bde815e48c6879ad"
+        ]
+      },
+      {
+        "area_id": "4815ff10d25549fda29fc0cb78540ab5",
+        "functionality": "Boundary test for Customer name: below minlength (1 chars)",
+        "title": "[Business Logic Failure] Boundary test for Customer name: below minlength (1 chars)",
+        "description": "Automated test case 'Boundary test for Customer name: below minlength (1 chars)' (tc_7810ffdc5ead) failed in environment 'testing' with categories ['business_logic_failure'] affecting suspected layers ['business_logic', 'frontend_application_logic']. Root cause analysis status is provisional pending Module 11 reproduction verification.",
+        "severity": "medium",
+        "priority": "p3_medium",
+        "affected_test_count": 1,
+        "expected_behaviour": "field_invalid expected True",
+        "actual_behaviour": "observed {'native_valid': True, 'native_message': '', 'custom_errors': []} (FORM_ASSERTION_FAILED)",
+        "evidence_references": [
+          "assert_b29c2597f163421e913bc1b09fbdf29f"
+        ],
+        "suspected_failure_layers": [
+          "business_logic",
+          "frontend_application_logic"
+        ],
+        "root_cause_hypotheses": [
+          {
+            "hypothesis_id": "hyp_det_1",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected business logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Compare server/client domain calculation rules against the approved business requirement specification."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 1
+          },
+          {
+            "hypothesis_id": "hyp_det_2",
+            "description": "[Business Logic or UI Assertion Mismatch] Suspected frontend application logic issue: Observed application output or UI state disagreed with approved test expectations.",
+            "suspected_failure_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "contradicting_evidence_ids": [],
+            "missing_evidence": [],
+            "evidence_strength": "moderate",
+            "recommended_verification_steps": [
+              "Inspect client-side error handling, state updates, and browser console stack traces.",
+              "Check whether failed network responses are silently ignored when rendering UI confirmation banners."
+            ],
+            "origin": "deterministic",
+            "validated": true,
+            "rank_order": 2
+          }
+        ],
+        "recommended_investigation": [
+          {
+            "title": "Investigate business logic",
+            "action_description": "Compare server/client domain calculation rules against the approved business requirement specification.",
+            "target_layer": "business_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "hypothesis_id": "hyp_det_1"
+          },
+          {
+            "title": "Investigate frontend application logic",
+            "action_description": "Inspect client-side error handling, state updates, and browser console stack traces.",
+            "target_layer": "frontend_application_logic",
+            "supporting_evidence_ids": [
+              "assert_b29c2597f163421e913bc1b09fbdf29f"
+            ],
+            "hypothesis_id": "hyp_det_2"
+          }
+        ],
+        "reproduction_status": "pending_reproduction",
+        "business_importance_rank": 2,
+        "workflow_interruption": false,
+        "evidence_strength": "strong",
+        "related_defect_ids": [
+          "4815ff10d25549fda29fc0cb78540ab5"
+        ]
+      }
+    ],
+    "healing": {
+      "attempts": 1,
+      "verified": 1
+    },
+    "limitations": [
+      "Observed functional testing score; not security, accessibility or production readiness certification.",
+      "Discovered functionality coverage is not measured by execution pass rate.",
+      "Suspected causes require investigation; a single passing retest does not prove a permanent fix."
+    ]
+  },
+  "page_errors": [],
+  "live_groq_tokens": 0
+}
